@@ -1,0 +1,9 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    dead_code: ignore
+
+custom_lint:
+  rules:
+    - custom_lint_plugin: false

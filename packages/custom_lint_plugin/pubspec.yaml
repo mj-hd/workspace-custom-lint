@@ -1,0 +1,16 @@
+name: custom_lint_plugin
+version: 1.0.0
+
+environment:
+  sdk: ^3.8.1
+
+resolution: workspace
+
+dependencies:
+  analyzer:
+  analyzer_plugin:
+  custom_lint:
+  custom_lint_builder:
+
+dev_dependencies:
+  lints:

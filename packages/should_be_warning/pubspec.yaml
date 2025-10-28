@@ -1,0 +1,14 @@
+name: should_be_warning
+version: 1.0.0
+
+environment:
+  sdk: ^3.8.1
+
+resolution: workspace
+
+dependencies:
+
+dev_dependencies:
+  custom_lint:
+  custom_lint_plugin:
+  lints:

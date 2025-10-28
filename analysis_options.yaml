@@ -1,0 +1,8 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    dead_code: error
+  # this line is required to trigger custom_lint
+  plugins:
+    - custom_lint

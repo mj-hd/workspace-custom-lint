@@ -1,0 +1,10 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    dead_code: info
+
+custom_lint:
+  rules:
+    - custom_lint_plugin:
+      severity: info
