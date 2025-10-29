@@ -3,6 +3,8 @@ include: package:lints/recommended.yaml
 analyzer:
   errors:
     dead_code: ignore
+  plugins:
+    - custom_lint
 
 custom_lint:
   rules:
